@@ -1,0 +1,7 @@
+{
+  "name": "Aarna's Cloud Kitchen",
+  "description": "Premium cloud kitchen with real-time order tracking and QR payments.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
